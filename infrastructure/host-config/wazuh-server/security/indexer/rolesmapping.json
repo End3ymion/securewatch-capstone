@@ -1,0 +1,125 @@
+{
+ "manage_snapshots": {
+  "hosts": [],
+  "users": [],
+  "reserved": true,
+  "hidden": false,
+  "backend_roles": [
+   "snapshotrestore"
+  ],
+  "and_backend_roles": []
+ },
+ "abcgroup_role": {
+  "hosts": [],
+  "users": [
+   "abcgroup_user"
+  ],
+  "reserved": false,
+  "hidden": false,
+  "backend_roles": [],
+  "and_backend_roles": []
+ },
+ "logstash": {
+  "hosts": [],
+  "users": [],
+  "reserved": false,
+  "hidden": false,
+  "backend_roles": [
+   "logstash"
+  ],
+  "and_backend_roles": []
+ },
+ "manage_wazuh_index": {
+  "hosts": [],
+  "users": [
+   "kibanaserver"
+  ],
+  "reserved": true,
+  "hidden": false,
+  "backend_roles": [],
+  "and_backend_roles": []
+ },
+ "dash_readonly": {
+  "hosts": [],
+  "users": [
+   "dash_ro"
+  ],
+  "reserved": false,
+  "hidden": false,
+  "backend_roles": [],
+  "and_backend_roles": []
+ },
+ "own_index": {
+  "hosts": [],
+  "users": [
+   "*"
+  ],
+  "reserved": false,
+  "hidden": false,
+  "backend_roles": [],
+  "and_backend_roles": [],
+  "description": "Allow full access to an index named like the username"
+ },
+ "kibana_user": {
+  "hosts": [],
+  "users": [],
+  "reserved": false,
+  "hidden": false,
+  "backend_roles": [
+   "kibanauser"
+  ],
+  "and_backend_roles": [],
+  "description": "Maps kibanauser to kibana_user"
+ },
+ "grafana_wazuh_DEF_ro": {
+  "hosts": [],
+  "users": [
+   "grafana_for_DEF"
+  ],
+  "reserved": false,
+  "hidden": false,
+  "backend_roles": [],
+  "and_backend_roles": []
+ },
+ "all_access": {
+  "hosts": [],
+  "users": [],
+  "reserved": true,
+  "hidden": false,
+  "backend_roles": [
+   "admin"
+  ],
+  "and_backend_roles": [],
+  "description": "Maps admin to all_access"
+ },
+ "readall": {
+  "hosts": [],
+  "users": [],
+  "reserved": true,
+  "hidden": false,
+  "backend_roles": [
+   "readall"
+  ],
+  "and_backend_roles": []
+ },
+ "defbank_role": {
+  "hosts": [],
+  "users": [
+   "defbank_user"
+  ],
+  "reserved": false,
+  "hidden": false,
+  "backend_roles": [],
+  "and_backend_roles": []
+ },
+ "kibana_server": {
+  "hosts": [],
+  "users": [
+   "kibanaserver"
+  ],
+  "reserved": true,
+  "hidden": false,
+  "backend_roles": [],
+  "and_backend_roles": []
+ }
+}

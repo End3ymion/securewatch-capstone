@@ -1,0 +1,106 @@
+[
+  {
+    "id": "A42", "tenant": "ABC-Group", "severity": "high", "caseId": "42",
+    "title": "Someone tried to log in to your Linux server 214 times",
+    "summary": "An outside address kept guessing passwords over SSH. It is on public abuse lists, so our SOC blocked it automatically.",
+    "machine": "abc-linux-server", "source": "203.0.113.45", "reputation": "92 / 100 abuse score",
+    "firstSeen": "Today, 14:02", "status": "contained", "needsAnswer": true,
+    "timeline": [
+      { "time": "14:02", "text": "Detected and checked reputation" },
+      { "time": "14:03", "text": "Address blocked for 10 minutes" },
+      { "time": "14:03", "text": "Case opened, analyst assigned" }
+    ],
+    "km": {
+      "title": "មាននរណាម្នាក់ព្យាយាមចូលម៉ាស៊ីនមេ Linux របស់អ្នកចំនួន 214 ដង",
+      "summary": "អាសយដ្ឋានពីខាងក្រៅបានទាយពាក្យសម្ងាត់ម្តងហើយម្តងទៀតតាម SSH។ អាសយដ្ឋាននេះមាននៅក្នុងបញ្ជីរំលោភបំពានសាធារណៈ ដូច្នេះ SOC របស់យើងបានបិទវាដោយស្វ័យប្រវត្តិ។",
+      "reputation": "ពិន្ទុរំលោភបំពាន 92 / 100",
+      "firstSeen": "ថ្ងៃនេះ 14:02",
+      "timeline": ["បានរកឃើញ និងពិនិត្យកេរ្តិ៍ឈ្មោះ", "បានបិទអាសយដ្ឋានរយៈពេល 10 នាទី", "បានបើកករណី និងចាត់តាំងអ្នកវិភាគ"]
+    }
+  },
+  {
+    "id": "A41", "tenant": "ABC-Group", "severity": "critical", "caseId": "41",
+    "title": "Harmful file removed from a Windows PC",
+    "summary": "A downloaded file was recognised as malware by 14 security engines. Our SOC deleted it automatically.",
+    "machine": "abc-win-pc01", "source": "-", "reputation": "14 engines flagged the file",
+    "firstSeen": "Yesterday, 10:15", "status": "resolved", "needsAnswer": false,
+    "timeline": [
+      { "time": "10:15", "text": "New file detected and checked" },
+      { "time": "10:15", "text": "File deleted" },
+      { "time": "11:40", "text": "Case closed by analyst" }
+    ],
+    "km": {
+      "title": "ឯកសារគ្រោះថ្នាក់ត្រូវបានលុបចេញពីកុំព្យូទ័រ Windows",
+      "summary": "ឯកសារដែលបានទាញយកត្រូវបានកំណត់ថាជាមេរោគដោយកម្មវិធីសុវត្ថិភាពចំនួន 14។ SOC របស់យើងបានលុបវាដោយស្វ័យប្រវត្តិ។",
+      "reputation": "កម្មវិធីសុវត្ថិភាព 14 បានរកឃើញឯកសារនេះ",
+      "firstSeen": "ម្សិលមិញ 10:15",
+      "timeline": ["បានរកឃើញ និងពិនិត្យឯកសារថ្មី", "បានលុបឯកសារ", "អ្នកវិភាគបានបិទករណី"]
+    }
+  },
+  {
+    "id": "A40", "tenant": "ABC-Group", "severity": "medium", "caseId": "40",
+    "title": "A system file was changed on your Linux PC",
+    "summary": "A monitored system file changed outside the usual update window. An analyst is checking whether it was planned.",
+    "machine": "abc-linux-pc", "source": "-", "reputation": "-",
+    "firstSeen": "Yesterday, 16:30", "status": "investigating", "needsAnswer": false,
+    "timeline": [
+      { "time": "16:30", "text": "Change detected" },
+      { "time": "16:45", "text": "Analyst investigating" }
+    ],
+    "km": {
+      "title": "ឯកសារប្រព័ន្ធត្រូវបានផ្លាស់ប្តូរនៅលើកុំព្យូទ័រ Linux របស់អ្នក",
+      "summary": "ឯកសារប្រព័ន្ធដែលកំពុងត្រួតពិនិត្យបានផ្លាស់ប្តូរក្រៅពេលធ្វើបច្ចុប្បន្នភាពធម្មតា។ អ្នកវិភាគកំពុងពិនិត្យថាតើវាជាការគ្រោងទុកឬអត់។",
+      "reputation": "-",
+      "firstSeen": "ម្សិលមិញ 16:30",
+      "timeline": ["បានរកឃើញការផ្លាស់ប្តូរ", "អ្នកវិភាគកំពុងស៊ើបអង្កេត"]
+    }
+  },
+  {
+    "id": "A39", "tenant": "ABC-Group", "severity": "low", "caseId": "39",
+    "title": "Login from your trusted office address",
+    "summary": "A login came from an address on your trusted list. Nothing was blocked; this is for your records.",
+    "machine": "abc-linux-server", "source": "192.0.2.10", "reputation": "Trusted",
+    "firstSeen": "Mon, 08:05", "status": "no_action", "needsAnswer": false,
+    "timeline": [ { "time": "08:05", "text": "Logged as low priority" } ],
+    "km": {
+      "title": "ការចូលពីអាសយដ្ឋានការិយាល័យដែលអ្នកទុកចិត្ត",
+      "summary": "ការចូលមួយបានមកពីអាសយដ្ឋាននៅក្នុងបញ្ជីទុកចិត្តរបស់អ្នក។ គ្មានអ្វីត្រូវបានបិទទេ នេះគ្រាន់តែសម្រាប់កំណត់ត្រារបស់អ្នក។",
+      "reputation": "ទុកចិត្ត",
+      "firstSeen": "ថ្ងៃច័ន្ទ 08:05",
+      "timeline": ["បានកត់ត្រាជាអាទិភាពទាប"]
+    }
+  },
+  {
+    "id": "D17", "tenant": "DEF-Bank", "severity": "high", "caseId": "17",
+    "title": "Repeated failed Windows logins from outside",
+    "summary": "An outside address tried many passwords on a Windows PC over Remote Desktop. Our SOC blocked it automatically.",
+    "machine": "def-win-pc02", "source": "198.51.100.77", "reputation": "88 / 100 abuse score",
+    "firstSeen": "Today, 09:41", "status": "contained", "needsAnswer": true,
+    "timeline": [
+      { "time": "09:41", "text": "Detected and checked reputation" },
+      { "time": "09:41", "text": "Address blocked for 10 minutes" }
+    ],
+    "km": {
+      "title": "ការចូល Windows បរាជ័យម្តងហើយម្តងទៀតពីខាងក្រៅ",
+      "summary": "អាសយដ្ឋានពីខាងក្រៅបានសាកល្បងពាក្យសម្ងាត់ជាច្រើនលើកុំព្យូទ័រ Windows តាម Remote Desktop។ SOC របស់យើងបានបិទវាដោយស្វ័យប្រវត្តិ។",
+      "reputation": "ពិន្ទុរំលោភបំពាន 88 / 100",
+      "firstSeen": "ថ្ងៃនេះ 09:41",
+      "timeline": ["បានរកឃើញ និងពិនិត្យកេរ្តិ៍ឈ្មោះ", "បានបិទអាសយដ្ឋានរយៈពេល 10 នាទី"]
+    }
+  },
+  {
+    "id": "D16", "tenant": "DEF-Bank", "severity": "low", "caseId": "16",
+    "title": "Login from your trusted office address",
+    "summary": "A login came from an address on your trusted list. Nothing was blocked; this is for your records.",
+    "machine": "def-linux-server", "source": "192.0.2.20", "reputation": "Trusted",
+    "firstSeen": "Mon, 08:05", "status": "no_action", "needsAnswer": false,
+    "timeline": [ { "time": "08:05", "text": "Logged as low priority" } ],
+    "km": {
+      "title": "ការចូលពីអាសយដ្ឋានការិយាល័យដែលអ្នកទុកចិត្ត",
+      "summary": "ការចូលមួយបានមកពីអាសយដ្ឋាននៅក្នុងបញ្ជីទុកចិត្តរបស់អ្នក។ គ្មានអ្វីត្រូវបានបិទទេ នេះគ្រាន់តែសម្រាប់កំណត់ត្រារបស់អ្នក។",
+      "reputation": "ទុកចិត្ត",
+      "firstSeen": "ថ្ងៃច័ន្ទ 08:05",
+      "timeline": ["បានកត់ត្រាជាអាទិភាពទាប"]
+    }
+  }
+]

@@ -1,0 +1,17 @@
+multi-node-wazuh.master-1	wazuh/wazuh-manager:4.14.9	Up 4 minutes
+multi-node-wazuh.worker-1	wazuh/wazuh-manager:4.14.9	Up 4 minutes
+vault-proxy	alpine/socat	Up 4 minutes
+multi-node-nginx-1	nginx:stable	Up 4 minutes
+multi-node-wazuh.dashboard-1	wazuh/wazuh-dashboard:4.14.9	Up 4 minutes
+multi-node-wazuh1.indexer-1	wazuh/wazuh-indexer:4.14.9	Up 4 minutes
+multi-node-wazuh3.indexer-1	wazuh/wazuh-indexer:4.14.9	Up 4 minutes
+multi-node-wazuh2.indexer-1	wazuh/wazuh-indexer:4.14.9	Up 4 minutes
+musing_khayyam	hello-world:latest	Restarting (0) 11 seconds ago
+
+alpine/socat:latest	0e7fa20211db	15.1MB
+nginx:stable	a7675fcee220	242MB
+wazuh/wazuh-manager:4.14.9	dbb337727a6b	2.73GB
+wazuh/wazuh-dashboard:4.14.9	e8e2340265fe	2.14GB
+wazuh/wazuh-indexer:4.14.9	615465315b56	2.56GB
+hello-world:latest	11a3eb1597e8	25.9kB
+wazuh/wazuh-certs-generator:0.0.4	369b4d58509a	437MB

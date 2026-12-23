@@ -1,0 +1,79 @@
+{
+ "dash_ro": {
+  "hash": "",
+  "reserved": false,
+  "hidden": false,
+  "backend_roles": [
+   ""
+  ],
+  "attributes": {},
+  "opendistro_security_roles": [],
+  "static": false
+ },
+ "grafana_for_DEF": {
+  "hash": "",
+  "reserved": false,
+  "hidden": false,
+  "backend_roles": [
+   ""
+  ],
+  "attributes": {},
+  "opendistro_security_roles": [],
+  "static": false
+ },
+ "abcgroup_user": {
+  "hash": "",
+  "reserved": false,
+  "hidden": false,
+  "backend_roles": [
+   ""
+  ],
+  "attributes": {},
+  "opendistro_security_roles": [],
+  "static": false
+ },
+ "defbank_user": {
+  "hash": "",
+  "reserved": false,
+  "hidden": false,
+  "backend_roles": [
+   ""
+  ],
+  "attributes": {},
+  "opendistro_security_roles": [],
+  "static": false
+ },
+ "shuffle_ar": {
+  "hash": "",
+  "reserved": false,
+  "hidden": false,
+  "backend_roles": [
+   ""
+  ],
+  "attributes": {},
+  "opendistro_security_roles": [],
+  "static": false
+ },
+ "admin": {
+  "hash": "",
+  "reserved": true,
+  "hidden": false,
+  "backend_roles": [
+   "admin"
+  ],
+  "attributes": {},
+  "description": "Demo admin user",
+  "opendistro_security_roles": [],
+  "static": false
+ },
+ "kibanaserver": {
+  "hash": "",
+  "reserved": true,
+  "hidden": false,
+  "backend_roles": [],
+  "attributes": {},
+  "description": "Demo kibanaserver user",
+  "opendistro_security_roles": [],
+  "static": false
+ }
+}

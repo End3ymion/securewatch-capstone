@@ -1,0 +1,8 @@
+<!-- Suppress Chromium QueryWorkingSetEx SeProfileSingleProcessPrivilege noise (event 4673 / rule 60107). -->
+<group name="windows,windows_security,">
+  <rule id="100200" level="0">
+    <if_sid>60107</if_sid>
+    <field name="win.eventdata.privilegeList">^SeProfileSingleProcessPrivilege$</field>
+    <description>Suppressed: Chromium QueryWorkingSetEx profiling privilege failure</description>
+  </rule>
+</group>

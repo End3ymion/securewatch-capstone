@@ -1,0 +1,14 @@
+
+Wazuh agent_control. List of available agents:
+   ID: 000, Name: wazuh.master (server), IP: 127.0.0.1, Active/Local
+   ID: 001, Name: Linux-Server, IP: any, Disconnected
+   ID: 002, Name: arch, IP: any, Active
+   ID: 003, Name: DESKTOP-2LAP2IT, IP: any, Disconnected
+   ID: 006, Name: rrms_web, IP: any, Active
+   ID: 005, Name: Ubuntu, IP: any, Disconnected
+   ID: 007, Name: Window-10, IP: any, Disconnected
+   ID: 008, Name: Window11, IP: any, Disconnected
+   ID: 009, Name: grafana-server, IP: any, Disconnected
+
+List of agentless devices:
+

@@ -1,0 +1,7 @@
+<!-- Suppress all Windows 4673/577 "Failed attempt to perform a privileged operation" alerts (rule 60107). -->
+<group name="windows,windows_security,">
+  <rule id="100201" level="0">
+    <if_sid>60107</if_sid>
+    <description>Suppressed: all Windows privileged service call failures (4673/577)</description>
+  </rule>
+</group>

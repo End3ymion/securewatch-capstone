@@ -1,0 +1,19 @@
+# Terraform working files and state
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+*.auto.tfvars
+
+# Credentials and keys
+*.pem
+*.key
+*.ppk
+.env
+.env.*
+!.env.example
+*.kdbx
+
+# Local noise
+crash.log
+.DS_Store

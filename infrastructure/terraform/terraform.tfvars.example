@@ -1,0 +1,17 @@
+# Copy to terraform.tfvars and fill in your own public key.
+# The defaults match the captured environment of 23 December 2026.
+# Restrict admin_cidr (and, if the agent and dashboard sources are known,
+# public_cidr) before launching anything.
+
+aws_region                 = "ap-southeast-1"
+ami_id                     = "ami-0080f2c6aa4e378b7"
+key_name                   = "wazuh-server-key"
+ssh_public_key             = "CHANGE_ME_SSH_PUBLIC_KEY"
+admin_cidr                 = "0.0.0.0/0" # captured value, restrict to your address
+public_cidr                = "0.0.0.0/0" # captured value, restrict where possible
+wazuh_instance_type        = "m5.xlarge"
+grafana_instance_type      = "t3.small"
+internal_tools_instance_type = "m7i.xlarge"
+wazuh_volume_size          = 100
+grafana_volume_size        = 20
+internal_tools_volume_size = 50

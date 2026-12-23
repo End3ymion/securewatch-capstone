@@ -1,0 +1,13 @@
+<!-- Successful remote logon after repeated failures from the same IP. -->
+<group name="windows,windows_security,authentication_success,brute_force_success,">
+  <rule id="100210" level="12" frequency="5" timeframe="240">
+    <if_sid>92657</if_sid>
+    <if_matched_sid>60122</if_matched_sid>
+    <same_field>win.eventdata.ipAddress</same_field>
+    <description>Successful remote logon after repeated failures - possible brute force success</description>
+    <mitre>
+      <id>T1110</id>
+      <id>T1078</id>
+    </mitre>
+  </rule>
+</group>

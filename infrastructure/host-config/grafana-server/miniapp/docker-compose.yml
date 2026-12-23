@@ -1,0 +1,34 @@
+# Mini App + Caddy (automatic HTTPS). Grafana keeps running separately on port 3000.
+services:
+  miniapp:
+    build: .
+    restart: unless-stopped
+    env_file: .env              # bot token etc. (only this container gets it)
+    environment:
+      - PORT=8080
+    volumes:
+      - ./tenants.json:/app/tenants.json:ro
+      - ./alerts.json:/app/alerts.json:ro
+      - miniapp_data:/app/data  # saved answers + settings (survives restarts)
+    expose:
+      - "8080"                  # reachable by Caddy only, not from the internet
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      - DOMAIN=${DOMAIN}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data        # keeps the HTTPS certificate across restarts
+      - caddy_config:/config
+    depends_on:
+      - miniapp
+
+volumes:
+  miniapp_data:
+  caddy_data:
+  caddy_config:

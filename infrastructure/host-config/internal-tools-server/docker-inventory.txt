@@ -1,0 +1,59 @@
+shufflehealthcheck_1-1-0.1.j4obphcer0mvae67bs895qud9	frikky/shuffle:shufflehealthcheck_1.1.0	Up About a minute
+shufflehealthcheck_1-1-0.2.eas1wnsi9ii4qo4jd8e6h5tuv	frikky/shuffle:shufflehealthcheck_1.1.0	Up About a minute
+shufflehealthcheck_1-1-0.3.c89fcv8okeldmfz0g5rim6u6m	frikky/shuffle:shufflehealthcheck_1.1.0	Up About a minute
+shuffle-ai_1-1-0.1.hq68r8n222a5l0oi7ddv3063y	frikky/shuffle:shuffle-ai_1.1.0	Up 4 minutes
+shuffle-ai_1-1-0.2.ywqnu95am09xl7nd335yik8kz	frikky/shuffle:shuffle-ai_1.1.0	Up 4 minutes
+shuffle-ai_1-1-0.3.rjsnv6cuvgsqky5i0xcq2s8kl	frikky/shuffle:shuffle-ai_1.1.0	Up 4 minutes
+shuffle-tools_1-2-0.1.cvo67u0i9b36jfwwug1800gcw	frikky/shuffle:shuffle-tools_1.2.0	Up 4 minutes
+http_1-4-0.2.sbm80ovs6pwsb35yjx0h9dzbr	frikky/shuffle:http_1.4.0	Up 4 minutes
+http_1-4-0.1.iskr7jhu3rnb9mfd3feu47t1f	frikky/shuffle:http_1.4.0	Up 4 minutes
+http_1-4-0.3.oihq7prxqjq8af57c8gj49lrn	frikky/shuffle:http_1.4.0	Up 4 minutes
+shuffle-tools_1-2-0.2.l8h3u6air58gzh6606xdr27ua	frikky/shuffle:shuffle-tools_1.2.0	Up 4 minutes
+shuffle-tools_1-2-0.3.z59zx5jzejq0kopar8r6f2wi2	frikky/shuffle:shuffle-tools_1.2.0	Up 4 minutes
+email_1-3-0.3.z7ym0dmjvhhtisa3g85bxa4p6	frikky/shuffle:email_1.3.0	Up 4 minutes
+email_1-3-0.2.aiquaewjooi55zuq5cmufytzd	frikky/shuffle:email_1.3.0	Up 4 minutes
+email_1-3-0.1.zgnnwl2s93obzmvz5s0dpig70	frikky/shuffle:email_1.3.0	Up 4 minutes
+shuffle-subflow_1-1-0.3.r1r11v6q7t1xbgwsxwv0cgbwe	f48433ad22b7	Up 4 minutes
+shuffle-subflow_1-1-0.1.3k3q4dlacbhmyikrynu0ozubm	f48433ad22b7	Up 4 minutes
+shuffle-subflow_1-1-0.2.w8s4cm97jpht8yvihsfl0jnkq	f48433ad22b7	Up 4 minutes
+shuffle-workers.1.5h6zlf1zaeb22rx6jilh7u7y1	ghcr.io/shuffle/shuffle-worker:latest	Up 4 minutes
+iriswebapp_worker	ghcr.io/dfir-iris/iriswebapp_app:v2.4.29	Up 4 minutes
+iriswebapp_app	ghcr.io/dfir-iris/iriswebapp_app:v2.4.29	Up 4 minutes
+tenzir-node	tenzir/tenzir:main	Up 4 minutes
+shuffle-frontend	ghcr.io/shuffle/shuffle-frontend:latest	Up 4 minutes
+shuffle-security	ghcr.io/shuffle/shuffle-security:latest	Up 4 minutes
+shuffle-backend	ghcr.io/shuffle/shuffle-backend:latest	Up 4 minutes
+shuffle-orborus	ghcr.io/shuffle/shuffle-orborus:latest	Up 4 minutes
+shuffle-opensearch	opensearchproject/opensearch:3.2.0	Up 4 minutes
+iriswebapp_nginx	ghcr.io/dfir-iris/iriswebapp_nginx:v2.4.29	Up 4 minutes (healthy)
+iriswebapp_rabbitmq	rabbitmq:3-management-alpine	Up 4 minutes
+iriswebapp_db	ghcr.io/dfir-iris/iriswebapp_db:v2.4.29	Up 4 minutes
+competent_hamilton	hello-world	Restarting (0) 45 seconds ago
+
+frikky/shuffle:ShuffleHealthcheck-776f32a7678a420dc0da989a59c7873e	49ef9cfbde2d	579MB
+frikky/shuffle:shufflehealthcheck_1.1.0	49ef9cfbde2d	579MB
+registry.hub.docker.com/frikky/shuffle:shufflehealthcheck_1.1.0	49ef9cfbde2d	579MB
+node:alpine	86e5f875d148	252MB
+frikky/shuffle:email_1.3.0	486830e2c106	564MB
+frikky/shuffle:shuffle-ai_1.1.0	cd55b37aad55	1.94GB
+frikky/shuffle:shuffle-tools_1.2.0	a935f55c7e1a	714MB
+frikky/shuffle:http_1.4.0	e41040f000bc	564MB
+frikky/shuffle:yara_1.0.0	c8a2dc3dd5b8	1.03GB
+frikky/shuffle:sigma_1.0.0	edf35631b6eb	572MB
+frikky/shuffle:shuffle-subflow_1.1.0	f4754ad58d6e	557MB
+frikky/shuffle:shuffle-subflow_1.0.0	df08f6b4adcc	554MB
+ghcr.io/shuffle/shuffle-security:latest	82cb17bf1703	338MB
+frikky/shuffle:app_sdk	73ba0b194479	553MB
+registry.hub.docker.com/frikky/shuffle:email_1.3.0	18030b79f21e	513MB
+python:3.10-alpine	8ca9f9d0f4df	90MB
+ghcr.io/shuffle/shuffle-backend:latest	6342d3996eb4	198MB
+ghcr.io/shuffle/shuffle-worker:latest	784f80e55e8e	173MB
+ghcr.io/shuffle/shuffle-frontend:latest	18c504a45ce8	286MB
+ghcr.io/shuffle/shuffle-orborus:latest	5fed3672b8be	169MB
+ghcr.io/dfir-iris/iriswebapp_app:v2.4.29	d7d23026bdde	2.24GB
+ghcr.io/dfir-iris/iriswebapp_db:v2.4.29	081ad1943328	381MB
+ghcr.io/dfir-iris/iriswebapp_nginx:v2.4.29	887b1eb8ceae	417MB
+hello-world:latest	c567b231f656	25.9kB
+tenzir/tenzir:main	fff163ce8598	1.88GB
+rabbitmq:3-management-alpine	606d8c0d6b3c	277MB
+opensearchproject/opensearch:3.2.0	23297b8d8545	2.48GB

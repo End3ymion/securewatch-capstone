@@ -1,0 +1,10 @@
+securewatch-miniapp-miniapp-1	securewatch-miniapp-miniapp	Up 4 minutes
+grafana-client-1	grafana/grafana-oss:latest	Up 4 minutes
+securewatch-miniapp-caddy-1	caddy:2	Up 4 minutes
+
+securewatch-miniapp-miniapp:latest	e9865a57564b	239MB
+node:22-alpine	4e5e4d771c83	240MB
+alpine:3	694479177966	13.1MB
+caddy:2	4851e54a46b2	92MB
+grafana/grafana-oss:latest	5dad0df181cb	1.47GB
+hello-world:latest	11a3eb1597e8	25.9kB

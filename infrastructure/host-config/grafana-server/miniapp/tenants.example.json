@@ -1,0 +1,4 @@
+{
+  "ABC-Group": { "users": ["111111111"], "grafana": "http://CHANGE_ME_GRAFANA_PUBLIC_IP:3000/?orgId=7" },
+  "DEF-Bank":  { "users": ["222222222"], "grafana": "" }
+}
